@@ -1,0 +1,2 @@
+generar un mapa de la republica mexicana con sus estados y capitales, la idea es aprender las capitales de los estados y que las respuestas vengan por opcion multiple
+quiero que sea en un ambiente grafico y amigable donde el espectador o usario seleciones las repuestas con un click.
